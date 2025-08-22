@@ -1,32 +1,28 @@
 'use client'
+import Button from "@/components/custom/Button"
 import Image from "next/image"
 
 export default function HeroSection() {
   return (
-    <section className="min-h-screen flex items-center" style={{ backgroundColor: "#FBEBB5" }}>
-      <div className="container mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+    <section className="min-h-screen flex items-center">
+      <div className="layout bg-[#FBEBB5] flex items-center justify-center">
+        <div className=" w-[440px] h-[276px] flex flex-col justify-start gap-12 items-start">
           {/* Left Content */}
-          <div className="space-y-6">
-            <h1 className="text-5xl lg:text-6xl font-medium text-black leading-tight">Rocket single seater</h1>
-            <button className="text-black border-b-2 border-black pb-2 hover:border-gray-600 transition-colors">
-              Shop Now
-            </button>
+          <h1 className="text-6xl lg:text-6xl font-medium text-black leading-tight">Rocket single seater</h1>
+          <Button label={"Shop Now"} />
           </div>
 
-          {/* Right Image */}
-          <div className="flex justify-center lg:justify-end">
-            <div className="relative">
-              <Image
-                src="/modern-cream-armchair.png"
-                alt="Rocket single seater chair"
-                width={500}
-                height={600}
-                className="object-contain"
-              />
-            </div>
-          </div>
+        {/* Right Image */}
+        <div className="flex justify-center lg:justify-between">
+          <Image
+            src="/images/Rocket-hero.png"
+            alt="Rocket single seater chair"
+            width={587}
+            height={1000}
+            className="w-full h-full object-contain"
+          />
         </div>
+
       </div>
     </section>
   )

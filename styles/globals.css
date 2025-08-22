@@ -30,7 +30,6 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-
 .layout {
-  @apply container px-4 mx-auto;
+  @apply container mx-auto px-4;
  }
