@@ -1,8 +1,8 @@
 @import "tailwindcss";
   
 @font-face {
-  font-family: "Manrope";
-  src: url("/public/fonts/Manrope-VariableFont_wght.ttf") format("truetype");
+  font-family: "Poppins";
+  src: url("/public/fonts/Poppins.ttf") format("truetype");
 }
 
 :root {

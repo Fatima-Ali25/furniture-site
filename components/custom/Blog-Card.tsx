@@ -10,8 +10,8 @@ interface BlogCardProps {
 
 export default function BlogCard({ title, date, image }: BlogCardProps) {
   return (
-    <div className="group cursor-pointer">
-      <div className="aspect-[4/3] bg-gray-100 rounded-lg overflow-hidden mb-4">
+    <div className="group cursor-pointer w-[393px] h-[555px]">
+      <div className="W-[393px] h-[393px] bg-gray-100 rounded-lg overflow-hidden mb-4">
         <Image
           src={image || "/placeholder.svg"}
           alt={title}

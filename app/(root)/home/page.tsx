@@ -1,5 +1,3 @@
-import BlogCard from '@/components/custom/Blog-Card'
-import ProductCard from '@/components/custom/Product-Card'
 import AsgaardSofa from '@/components/ui/home/AsgaardSofa'
 import FeaturedProduct from '@/components/ui/home/Featured-Product'
 import HeroSection from '@/components/ui/home/HeroSection'
